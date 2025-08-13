@@ -1,0 +1,37 @@
+[
+  {
+    "key": "processing",
+    "patterns": [
+      "processing fee",
+      "handling fee"
+    ],
+    "severity": "high",
+    "tips": [
+      "Try paying at the counter",
+      "Ask for a waiver"
+    ]
+  },
+  {
+    "key": "convenience",
+    "patterns": [
+      "convenience fee"
+    ],
+    "severity": "high",
+    "tips": [
+      "Look for 'standard checkout'",
+      "Pick basic delivery"
+    ]
+  },
+  {
+    "key": "resort",
+    "patterns": [
+      "resort fee",
+      "destination fee"
+    ],
+    "severity": "medium",
+    "tips": [
+      "Request itemization",
+      "Clarify opt-out options"
+    ]
+  }
+]

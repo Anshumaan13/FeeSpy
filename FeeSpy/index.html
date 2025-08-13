@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FeeSpy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>FeeSpy</h1>
+    <p>Find and fight hidden fees — all offline, in your browser.</p>
+  </header>
+  <main>
+    <section id="input-section">
+      <textarea id="text-input" placeholder="Paste your bill or receipt text here"></textarea>
+      <input type="file" id="file-input" accept=".pdf,.png,.jpg,.jpeg" />
+      <button id="analyze-btn">Analyze</button>
+    </section>
+    <section id="results-section">
+      <h2>Detected Fees</h2>
+      <ul id="results-list"></ul>
+    </section>
+    <section id="dispute-section">
+      <button id="copy-dispute-btn">Copy Dispute Message</button>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

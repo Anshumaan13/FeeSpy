@@ -1,0 +1,108 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(120deg, #f0f4ff, #ffffff);
+  color: #333;
+}
+
+header {
+  background: #4a69bd;
+  color: #fff;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+header p {
+  margin: 0.5rem 0 0;
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#input-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+textarea {
+  width: 100%;
+  height: 150px;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  resize: vertical;
+}
+
+input[type="file"] {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+button {
+  padding: 0.8rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #4a69bd;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #3b55a0;
+}
+
+#results-section {
+  margin-top: 2rem;
+}
+
+#results-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+#results-list li {
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.fee-high {
+  background: #ffcccc;
+  border-left: 5px solid #e74c3c;
+}
+
+.fee-medium {
+  background: #fff0b3;
+  border-left: 5px solid #f39c12;
+}
+
+#copy-dispute-btn {
+  margin-top: 1rem;
+  background: #27ae60;
+}
+
+#copy-dispute-btn:hover {
+  background: #1e8449;
+}
